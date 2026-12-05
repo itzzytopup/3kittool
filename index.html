@@ -3,126 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>3KitTool ⚡ Free Online Gaming, QR & Daily Utility Tools</title>
-  <meta name="description" content="3KitTool offers free online tools including FF Stylish Name Generator, QR Code Maker, Strong Password Generator, and Word Counter.">
-  <style>
-    :root {
-      --bg: #0b0f19;
-      --card: #131b2e;
-      --border: rgba(255, 255, 255, 0.08);
-      --accent: #38bdf8;
-      --accent-hover: #0284c7;
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    body { background: var(--bg); color: var(--text); line-height: 1.6; padding-bottom: 50px; }
-
-    /* HEADER */
-    header {
-      background: rgba(19, 27, 46, 0.95);
-      backdrop-filter: blur(10px);
-      padding: 15px 20px;
-      border-bottom: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
-    .logo { font-size: 20px; font-weight: 900; color: #fff; text-decoration: none; letter-spacing: 0.5px; }
-    .logo span { color: var(--accent); }
-    nav a { color: var(--muted); text-decoration: none; font-size: 13px; margin-left: 14px; font-weight: 600; }
-    nav a:hover { color: var(--accent); }
-
-    .container { max-width: 820px; margin: 0 auto; padding: 20px 16px; }
-
-    /* HERO */
-    .hero { text-align: center; padding: 26px 16px; background: linear-gradient(135deg, #131b2e 0%, #0f172a 100%); border: 1px solid var(--border); border-radius: 18px; margin-bottom: 24px; }
-    .hero h1 { font-size: 24px; margin-bottom: 8px; }
-    .hero p { font-size: 14px; color: var(--muted); max-width: 540px; margin: 0 auto; }
-
-    /* TOOL TABS */
-    .tool-tabs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 22px; }
-    @media (min-width: 600px) { .tool-tabs { grid-template-columns: repeat(4, 1fr); } }
-    .tab-btn {
-      background: var(--card);
-      border: 1px solid var(--border);
-      color: var(--text);
-      padding: 12px 10px;
-      border-radius: 12px;
-      font-size: 13px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: 0.2s;
-    }
-    .tab-btn.active { background: var(--accent); color: #0b0f19; border-color: var(--accent); }
-
-    /* TOOL PANELS */
-    .tool-panel { display: none; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 22px; margin-bottom: 26px; }
-    .tool-panel.active { display: block; }
-    .tool-panel h2 { font-size: 18px; color: var(--accent); margin-bottom: 14px; }
-
-    input, textarea {
-      width: 100%;
-      padding: 12px 14px;
-      border-radius: 10px;
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      background: var(--bg);
-      color: #fff;
-      font-size: 14px;
-      margin-bottom: 14px;
-      outline: none;
-    }
-    input:focus, textarea:focus { border-color: var(--accent); }
-
-    .btn {
-      background: var(--accent);
-      color: #0b0f19;
-      border: none;
-      padding: 10px 18px;
-      border-radius: 10px;
-      font-size: 14px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-    .btn:hover { background: var(--accent-hover); color: #fff; }
-
-    /* NAME GENERATOR LIST */
-    .name-list { display: grid; gap: 10px; }
-    .name-item { background: var(--bg); padding: 11px 14px; border-radius: 10px; display: flex; justify-content: space-between; align-items: center; border: 1px solid var(--border); }
-    .name-item span { font-size: 14px; font-weight: 600; word-break: break-all; }
-    .copy-sm { background: rgba(56, 189, 248, 0.15); color: var(--accent); border: 1px solid var(--accent); padding: 5px 10px; border-radius: 7px; font-size: 12px; font-weight: 700; cursor: pointer; }
-
-    /* QR BOX */
-    .qr-result { text-align: center; margin-top: 16px; }
-    .qr-result img { background: #fff; padding: 10px; border-radius: 12px; max-width: 200px; }
-
-    /* WORD COUNTER STATS */
-    .stats-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; text-align: center; }
-    .stat-box { background: var(--bg); padding: 14px; border-radius: 12px; border: 1px solid var(--border); }
-    .stat-box strong { display: block; font-size: 22px; color: var(--accent); }
-    .stat-box span { font-size: 12px; color: var(--muted); }
-
-    /* ARTICLE & ADSENSE CONTENT */
-    .article-box { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-bottom: 24px; }
-    .article-box h2 { font-size: 18px; color: #fff; margin-bottom: 10px; }
-    .article-box h3 { font-size: 15px; color: var(--accent); margin: 16px 0 6px; }
-    .article-box p, .article-box li { font-size: 14px; color: var(--muted); margin-bottom: 10px; }
-    .article-box ul { padding-left: 20px; }
-
-    /* FOOTER */
-    footer { text-align: center; border-top: 1px solid var(--border); padding-top: 24px; font-size: 13px; color: var(--muted); }
-    .footer-links { margin-bottom: 10px; }
-    .footer-links a { color: var(--accent); text-decoration: none; margin: 0 10px; cursor: pointer; }
-
-    /* INFO MODAL (About / Privacy / Terms) */
-    .info-modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.85); z-index: 500; align-items: center; justify-content: center; padding: 16px; }
-    .info-modal.open { display: flex; }
-    .info-content { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 24px; max-width: 550px; width: 100%; max-height: 80vh; overflow-y: auto; position: relative; }
-    .close-btn { position: absolute; top: 14px; right: 16px; background: none; border: none; color: #fff; font-size: 24px; cursor: pointer; }
-  </style>
+  <title>3KitTool - Free Online Gaming & Utility Tools</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -131,53 +13,47 @@
     <nav>
       <a href="#tools">Tools</a>
       <a href="#guide">Guide</a>
-      <a onclick="openPolicy('about')">About</a>
     </nav>
   </header>
 
   <main class="container">
     <section class="hero">
       <h1>All-in-One Free Online Utility & Gaming Tools</h1>
-      <p>Fast, secure, browser-based tools for gamers, creators, and everyday tasks. No installation or sign-up required.</p>
+      <p>Fast, secure, browser-based tools for gamers and everyday tasks.</p>
     </section>
 
-    <!-- TOOL SELECTOR BUTTONS -->
     <div class="tool-tabs" id="tools">
-      <button class="tab-btn active" onclick="switchTool('nameTool', this)">🎮 FF Name Maker</button>
-      <button class="tab-btn" onclick="switchTool('qrTool', this)">📱 QR Generator</button>
-      <button class="tab-btn" onclick="switchTool('passTool', this)">🔐 Password Maker</button>
-      <button class="tab-btn" onclick="switchTool('wordTool', this)">📝 Word Counter</button>
+      <button class="tab-btn active" data-target="nameTool">🎮 FF Name Maker</button>
+      <button class="tab-btn" data-target="qrTool">📱 QR Generator</button>
+      <button class="tab-btn" data-target="passTool">🔐 Password Maker</button>
+      <button class="tab-btn" data-target="wordTool">📝 Word Counter</button>
     </div>
 
-    <!-- TOOL 1: STYLISH NAME GENERATOR -->
     <section id="nameTool" class="tool-panel active">
       <h2>🎮 Free Fire & Gaming Stylish Name Generator</h2>
       <input type="text" id="nameInput" placeholder="Enter your gaming nickname..." value="Itzzy">
       <div class="name-list" id="nameList"></div>
     </section>
 
-    <!-- TOOL 2: QR CODE GENERATOR -->
     <section id="qrTool" class="tool-panel">
       <h2>📱 Instant QR Code Generator</h2>
-      <input type="text" id="qrInput" placeholder="Enter website URL, text, or WhatsApp link (e.g. https://3kittool.com)" value="https://github.io">
-      <button class="btn" onclick="generateQR()">Generate QR Code</button>
+      <input type="text" id="qrInput" placeholder="Enter website URL or text..." value="https://github.io">
+      <button class="btn" id="qrBtn">Generate QR Code</button>
       <div class="qr-result" id="qrResult"></div>
     </section>
 
-    <!-- TOOL 3: STRONG PASSWORD GENERATOR -->
     <section id="passTool" class="tool-panel">
       <h2>🔐 Strong Password Generator</h2>
-      <input type="text" id="passOutput" readonly value="Click Generate to create a password">
-      <div style="display:flex; gap:10px;">
-        <button class="btn" onclick="generatePass()">Generate Password</button>
-        <button class="copy-sm" onclick="copyPass()">Copy Password</button>
+      <input type="text" id="passOutput" readonly value="Click Generate">
+      <div class="btn-row">
+        <button class="btn" id="genPassBtn">Generate Password</button>
+        <button class="copy-sm" id="copyPassBtn">Copy Password</button>
       </div>
     </section>
 
-    <!-- TOOL 4: WORD & CHARACTER COUNTER -->
     <section id="wordTool" class="tool-panel">
       <h2>📝 Word & Character Counter</h2>
-      <textarea id="wordInput" rows="5" placeholder="Paste or type your text here to count words and characters..."></textarea>
+      <textarea id="wordInput" rows="5" placeholder="Type or paste your text here..."></textarea>
       <div class="stats-grid">
         <div class="stat-box"><strong id="wordCount">0</strong><span>Words</span></div>
         <div class="stat-box"><strong id="charCount">0</strong><span>Characters</span></div>
@@ -185,23 +61,16 @@
       </div>
     </section>
 
-    <!-- EDUCATIONAL GUIDE FOR SEO & ADSENSE -->
     <article class="article-box" id="guide">
       <h2>Why Use 3KitTool Browser Utilities?</h2>
-      <p>3KitTool provides lightweight, privacy-focused web utilities that run directly inside your web browser. Unlike traditional websites that upload your data to external servers, our tools process text, passwords, and formatting locally on your device.</p>
-
-      <h3>Key Features Included:</h3>
-      <ul>
-        <li><strong>Gaming Stylish Name Generator:</strong> Create unique Unicode nicknames with symbols for Free Fire, PUBG Mobile, and COD Mobile.</li>
-        <li><strong>QR Code Maker:</strong> Instantly convert links, business contacts, or social media profiles into scannable QR codes.</li>
-        <li><strong>Secure Password Generator:</strong> Generate randomized alphanumeric passwords with special symbols to protect your online accounts.</li>
-        <li><strong>Real-Time Word Counter:</strong> Track word counts, character limits, and line breaks for essays, social media posts, and SEO articles.</li>
-      </ul>
+      <p>3KitTool provides fast, privacy-focused web utilities that run directly inside your web browser without storing your personal data.</p>
     </article>
 
     <footer>
-      <div class="footer-links">
-        <a onclick="openPolicy('about')">About Us</a>
-        <a onclick="openPolicy('privacy')">Privacy Policy</a>
-        <a onclick="openPolicy('terms')">Terms & Conditions</a>
-      </div>
+      <p>© 2026 3KitTool • Free Online Utilities</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
