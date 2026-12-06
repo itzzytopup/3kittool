@@ -48,9 +48,19 @@ updateNames();
 // 2. QR Generator
 document.getElementById("qrBtn").addEventListener("click", function() {
   var data = document.getElementById("qrInput").value.trim();
-  if (!data) return;
-  var url = "https://qrserver.com" + encodeURIComponent(data);
-  document.getElementById("qrResult").innerHTML = '<img src="' + url + '" alt="QR Code">';
+  var result = document.getElementById("qrResult");
+
+  if (!data) {
+    result.textContent = "Enter text or a URL";
+    return;
+  }
+
+  var url =
+    "https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=" +
+    encodeURIComponent(data);
+
+  result.innerHTML =
+    '<img src="' + url + '" alt="Generated QR Code" width="220" height="220">';
 });
 
 // 3. Password Generator
