@@ -12,8 +12,12 @@ header { background: var(--card); padding: 15px 20px; border-bottom: 1px solid v
 .logo { font-size: 20px; font-weight: 900; color: #fff; text-decoration: none; }
 .logo span { color: var(--accent); }
 nav a { color: var(--muted); text-decoration: none; font-size: 13px; margin-left: 14px; }
-.language-switcher { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 13px; }
-.language-switcher .gtranslate_wrapper { color: var(--text); }
+.language-switcher { display: flex; align-items: center; gap: 8px; color: var(--accent); font-size: 12px; }
+.language-switcher .gtranslate_wrapper { color: var(--accent); font-size: 12px; transform: scale(0.82); transform-origin: right center; }
+.language-switcher .gt_float_switcher { background: var(--card) !important; color: var(--accent) !important; box-shadow: none !important; border: 1px solid var(--border); border-radius: 8px; }
+.language-switcher .gt_float_switcher .gt-selected { background: var(--card) !important; color: var(--accent) !important; }
+.language-switcher .gt_float_switcher .gt_options { background: var(--card) !important; border-color: var(--border) !important; }
+.language-switcher .gt_float_switcher .gt_options a { color: var(--text) !important; }
 .container { max-width: 800px; margin: 0 auto; padding: 20px 16px; }
 .hero { text-align: center; padding: 24px 16px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; margin-bottom: 20px; }
 .hero h1 { font-size: 22px; margin-bottom: 6px; }
