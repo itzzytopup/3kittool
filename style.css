@@ -22,7 +22,9 @@ nav a { color: var(--muted); text-decoration: none; font-size: 13px; margin-left
 .tool-panel { display: none; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px; margin-bottom: 24px; }
 .tool-panel.active { display: block; }
 .tool-panel h2 { font-size: 17px; color: var(--accent); margin-bottom: 14px; }
-input, textarea { width: 100%; padding: 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg); color: #fff; margin-bottom: 14px; }
+input, textarea, select { width: 100%; padding: 12px; border-radius: 10px; border: 1px solid var(--border); background: var(--bg); color: #fff; margin: 6px 0 14px; }
+select { cursor: pointer; }
+label { display: block; color: var(--muted); font-size: 14px; }
 .btn { background: var(--accent); color: #0b0f19; border: none; padding: 10px 16px; border-radius: 10px; font-weight: 700; cursor: pointer; }
 .btn-row { display: flex; gap: 10px; }
 .name-list { display: grid; gap: 10px; }
@@ -35,3 +37,13 @@ input, textarea { width: 100%; padding: 12px; border-radius: 10px; border: 1px s
 .stat-box strong { display: block; font-size: 20px; color: var(--accent); }
 .article-box { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 20px; margin-bottom: 20px; }
 footer { text-align: center; font-size: 12px; color: var(--muted); }
+.tool-help { color: var(--muted); margin: -6px 0 14px; font-size: 14px; }
+.form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.tool-result { margin-top: 14px; min-height: 1.5em; font-weight: 700; color: var(--accent); overflow-wrap: anywhere; }
+.disclaimer { margin-top: 8px; color: var(--muted); font-size: 12px; }
+@media (max-width: 520px) {
+  .form-grid { grid-template-columns: 1fr; gap: 0; }
+  .tool-panel { padding: 16px; }
+  .tool-tabs { gap: 8px; }
+  .tab-btn { padding: 10px 6px; font-size: 13px; }
+}
