@@ -7,7 +7,6 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
   <header>
     <a href="#" class="logo">3Kit<span>Tool</span> ⚡</a>
     <nav>
@@ -27,6 +26,9 @@
       <button class="tab-btn" data-target="qrTool">📱 QR Generator</button>
       <button class="tab-btn" data-target="passTool">🔐 Password Maker</button>
       <button class="tab-btn" data-target="wordTool">📝 Word Counter</button>
+      <button class="tab-btn" data-target="bmiTool">⚖️ BMI Calculator</button>
+      <button class="tab-btn" data-target="timezoneTool">🕒 Time Zone</button>
+      <button class="tab-btn" data-target="currencyTool">💱 Currency</button>
     </div>
 
     <section id="nameTool" class="tool-panel active">
@@ -61,16 +63,50 @@
       </div>
     </section>
 
+    <section id="bmiTool" class="tool-panel">
+      <h2>⚖️ BMI Calculator</h2>
+      <p class="tool-help">Enter your weight in kilograms and height in centimeters.</p>
+      <div class="form-grid">
+        <label>Weight (kg)<input type="number" id="bmiWeight" min="1" max="500" step="0.1" placeholder="e.g. 65"></label>
+        <label>Height (cm)<input type="number" id="bmiHeight" min="50" max="280" step="0.1" placeholder="e.g. 170"></label>
+      </div>
+      <button class="btn" id="bmiBtn">Calculate BMI</button>
+      <p class="tool-result" id="bmiResult" aria-live="polite"></p>
+      <p class="disclaimer">BMI is a general screening measure, not a medical diagnosis.</p>
+    </section>
+
+    <section id="timezoneTool" class="tool-panel">
+      <h2>🕒 Time Zone Converter</h2>
+      <p class="tool-help">Convert a date and time between two time zones.</p>
+      <label>Date and time<input type="datetime-local" id="timeInput"></label>
+      <div class="form-grid">
+        <label>From time zone<select id="fromTimezone"></select></label>
+        <label>To time zone<select id="toTimezone"></select></label>
+      </div>
+      <button class="btn" id="timeBtn">Convert Time</button>
+      <p class="tool-result" id="timeResult" aria-live="polite"></p>
+    </section>
+
+    <section id="currencyTool" class="tool-panel">
+      <h2>💱 Currency Converter</h2>
+      <p class="tool-help">Rates are fetched online and may be indicative; check live rates before making a transaction.</p>
+      <label>Amount<input type="number" id="currencyAmount" min="0" step="any" value="1" placeholder="Enter amount"></label>
+      <div class="form-grid">
+        <label>From currency<select id="currencyFrom"></select></label>
+        <label>To currency<select id="currencyTo"></select></label>
+      </div>
+      <button class="btn" id="currencyBtn">Convert Currency</button>
+      <p class="tool-result" id="currencyResult" aria-live="polite"></p>
+      <p class="disclaimer">Requires an internet connection. Exchange rates are provided by a third-party service.</p>
+    </section>
+
     <article class="article-box" id="guide">
       <h2>Why Use 3KitTool Browser Utilities?</h2>
       <p>3KitTool provides fast, privacy-focused web utilities that run directly inside your web browser without storing your personal data.</p>
     </article>
 
-    <footer>
-      <p>© 2026 3KitTool • Free Online Utilities</p>
-    </footer>
+    <footer><p>© 2026 3KitTool • Free Online Utilities</p></footer>
   </main>
-
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
