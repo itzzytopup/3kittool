@@ -18,8 +18,8 @@ nav a { color: var(--muted); text-decoration: none; font-size: 13px; margin-left
 .language-switcher .gt_float_switcher .gt-selected { background: var(--card) !important; color: var(--accent) !important; }
 .language-switcher .gt_float_switcher .gt_options { background: var(--card) !important; border-color: var(--border) !important; }
 .language-switcher .gt_float_switcher .gt_options a { color: var(--text) !important; }
-/* Hide the plugin's extra fixed bottom switcher; keep the header language selector. */
-body > .gt_float_switcher { display: none !important; }
+/* Hide the floating language-name/flag badge wherever the widget injects it. */
+.gt_float_switcher { display: none !important; }
 .container { max-width: 800px; margin: 0 auto; padding: 20px 16px; }
 .hero { text-align: center; padding: 24px 16px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; margin-bottom: 20px; }
 .hero h1 { font-size: 22px; margin-bottom: 6px; }
